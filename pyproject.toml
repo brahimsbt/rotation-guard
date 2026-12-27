@@ -7,7 +7,7 @@ name = "rotation-guard"
 version = "0.0.1"
 description = "Predict how flight delays spread and suggest swaps."
 requires-python = ">=3.12"
-dependencies = ["duckdb", "requests"]
+dependencies = ["airportsdata", "duckdb", "requests"]
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
