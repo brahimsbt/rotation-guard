@@ -45,7 +45,8 @@ def flights_utc(source=SOURCE):
             sched_dep + {minutes("DepDelay")} AS actual_dep,
             sched_arr + {minutes("ArrDelay")} AS actual_arr,
             strftime(timezone(dest_tz, timezone('UTC', sched_arr)), '%H%M')
-                = replace(CRSArrTime, '2400', '0000') AS time_ok
+                = replace(CRSArrTime, '2400', '0000') AS time_ok,
+            Flight_Number_Reporting_Airline AS flight_number
         FROM planned
     """)
 

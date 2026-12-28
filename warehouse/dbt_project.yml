@@ -1,0 +1,10 @@
+name: rotation_guard
+version: "1.0"
+profile: rotation_guard
+
+flags:
+  send_anonymous_usage_stats: false
+
+models:
+  rotation_guard:
+    materialized: table

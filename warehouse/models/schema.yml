@@ -1,0 +1,13 @@
+models:
+  - name: flights
+    description: Completed flights with times in UTC.
+    columns:
+      - name: flight_id
+        data_tests: [unique, not_null]
+      - name: tail_number
+        data_tests: [not_null]
+  - name: rotations
+    description: Each flight linked to the previous flight of the same aircraft.
+    columns:
+      - name: flight_id
+        data_tests: [unique, not_null]

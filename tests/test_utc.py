@@ -18,13 +18,15 @@ def times(tmp_path):
     path = (tmp_path / "flights.parquet").as_posix()
     duckdb.sql(f"""
         COPY (
-            SELECT *, 'WN' AS Reporting_Airline, 'N1' AS Tail_Number
+            SELECT *, 'WN' AS Reporting_Airline, 'N1' AS Tail_Number,
+                '1' AS Flight_Number_Reporting_Airline
             FROM (VALUES {FLIGHTS}) AS t(FlightDate, Origin, Dest, CRSDepTime,
                 CRSArrTime, CRSElapsedTime, DepDelay, ArrDelay)
         ) TO '{path}' (FORMAT parquet)
     """)
     rows = utc.flights_utc(path).fetchall()
-    return {(str(row[0]), row[3]): row[5:] for row in rows}
+    return {(str(row[0]), row[3]): row[5:10] for row in rows}
+
 
 def test_flight_that_leaves_before_midnight_and_lands_after(times):
     assert times["2026-10-15", "LAS"] == (
