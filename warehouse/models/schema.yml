@@ -11,3 +11,13 @@ models:
     columns:
       - name: flight_id
         data_tests: [unique, not_null]
+  - name: broken_links
+    description: Flights that do not leave from the last known airport, with a likely reason.
+    columns:
+      - name: reason
+        data_tests: [not_null]
+  - name: minimum_ground
+    description: Fast turnaround by airline and airport, measured on late aircraft.
+    columns:
+      - name: minimum_minutes
+        data_tests: [not_null]

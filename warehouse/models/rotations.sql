@@ -2,11 +2,12 @@
 WITH linked AS (
     SELECT
         *,
+        LAG(flight_date) OVER aircraft AS previous_date,
         LAG(dest) OVER aircraft AS previous_dest,
         LAG(sched_arr) OVER aircraft AS previous_sched_arr,
         LAG(actual_arr) OVER aircraft AS previous_actual_arr
     FROM {{ ref('flights') }}
-    WINDOW aircraft AS (PARTITION BY tail_number ORDER BY actual_dep)
+    WINDOW aircraft AS (PARTITION BY tail_number ORDER BY actual_dep, flight_id)
 )
 
 SELECT
