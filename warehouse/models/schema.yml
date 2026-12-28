@@ -21,3 +21,10 @@ models:
     columns:
       - name: minimum_minutes
         data_tests: [not_null]
+  - name: simple_rule
+    description: Departure delay predicted from the late arrival of the same aircraft.
+    columns:
+      - name: flight_id
+        data_tests: [unique, not_null]
+      - name: predicted_delay
+        data_tests: [not_null]
