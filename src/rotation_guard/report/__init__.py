@@ -1,0 +1,1 @@
+"""Prepare small tables for Power BI."""

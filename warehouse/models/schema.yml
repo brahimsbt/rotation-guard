@@ -28,3 +28,10 @@ models:
         data_tests: [unique, not_null]
       - name: predicted_delay
         data_tests: [not_null]
+  - name: features
+    description: What is known two hours before departure, and the real delay.
+    columns:
+      - name: flight_id
+        data_tests: [unique, not_null]
+      - name: aircraft_status
+        data_tests: [not_null]
