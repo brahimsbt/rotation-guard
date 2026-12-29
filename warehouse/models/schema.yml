@@ -35,3 +35,10 @@ models:
         data_tests: [unique, not_null]
       - name: aircraft_status
         data_tests: [not_null]
+  - name: legs
+    description: One row per flight in the planned order, ready for the simulator.
+    columns:
+      - name: flight_id
+        data_tests: [unique, not_null]
+      - name: minimum_ground
+        data_tests: [not_null]
