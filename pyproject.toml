@@ -13,6 +13,7 @@ dependencies = ["airportsdata", "duckdb", "requests"]
 dev = ["pytest", "ruff"]
 warehouse = ["dbt-duckdb"]
 ml = ["lightgbm", "matplotlib", "ortools", "pandas", "scikit-learn"]
+api = ["fastapi", "httpx", "uvicorn"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
