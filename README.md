@@ -12,6 +12,13 @@ Measured once on September and October 2026, for Southwest. See [swap results](d
 the [model card](docs/model_card.md) and the [simulator check](docs/simulator.md).
 The gain is an estimate from a simulator, not a measured saving.
 
+## Try the demo
+The demo needs no data and no account. It replays five prepared days.
+```
+python -m pip install -e ".[app]"
+python -m streamlit run app/Swaps_of_the_day.py
+```
+
 ## Try the API
 
 ```
