@@ -12,7 +12,7 @@ dependencies = ["airportsdata", "duckdb", "requests"]
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
 warehouse = ["dbt-duckdb"]
-ml = ["lightgbm", "matplotlib", "pandas", "scikit-learn"]
+ml = ["lightgbm", "matplotlib", "ortools", "pandas", "scikit-learn"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

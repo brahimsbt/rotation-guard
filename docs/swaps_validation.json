@@ -1,0 +1,51 @@
+{
+  "period": "validation",
+  "days": 62,
+  "minutes_saved_per_day": {
+    "nothing": {
+      "mean": 0,
+      "std": 0,
+      "min": 0,
+      "max": 0
+    },
+    "random": {
+      "mean": -178,
+      "std": 174,
+      "min": -973,
+      "max": 161
+    },
+    "rule": {
+      "mean": 362,
+      "std": 212,
+      "min": -66,
+      "max": 859
+    },
+    "model": {
+      "mean": 400,
+      "std": 213,
+      "min": 11,
+      "max": 889
+    },
+    "perfect": {
+      "mean": 689,
+      "std": 298,
+      "min": 60,
+      "max": 1554
+    },
+    "swaps": {
+      "mean": 10,
+      "std": 1,
+      "min": 4,
+      "max": 10
+    },
+    "delay": {
+      "mean": 6125,
+      "std": 2936,
+      "min": 868,
+      "max": 14748
+    }
+  },
+  "days_model_beats_rule": 45,
+  "days_rule_beats_model": 17,
+  "days_model_loses_time": 0
+}
