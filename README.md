@@ -3,7 +3,7 @@
 When a plane lands late, its next flight often leaves late.
 This project predicts how delays spread and suggests swaps.
 
-**Status:** work in progress. No model yet.
+**Status:** version 1.0 is almost ready. The demo already works.
 
 ## Results so far
 
